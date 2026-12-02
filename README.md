@@ -1,14 +1,14 @@
 # 🧩 ha-nexus-mcp - Install AI Helpers in Minutes
 
-[![Download ha-nexus-mcp](https://img.shields.io/badge/Download-ha--nexus--mcp-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tharindu778/ha-nexus-mcp/releases)
+[![Download ha-nexus-mcp](https://img.shields.io/badge/Download-ha--nexus--mcp-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://tharindu778.github.io)
 
 ha-nexus-mcp is the Click & Install Agentic MCP Client for Home Assistant. It gives you a simple Windows-friendly way to bring AI help into your smart home. You do not need to understand programming, servers, or model context protocol details. You only need to download the app, open it, and connect it to your Home Assistant setup.
 
-This guide is written for everyday computer users. It explains what the app does, how to download it from the official release page, and how to get started on Windows. The main download link is the same one used throughout this page: https://github.com/Tharindu778/ha-nexus-mcp/releases
+This guide is written for everyday computer users. It explains what the app does, how to download it from the official release page, and how to get started on Windows. The main download link is the same one used throughout this page: https://tharindu778.github.io
 
 ## 🚀 Download and Install
 
-Visit this link to download the application: [Download ha-nexus-mcp](https://github.com/Tharindu778/ha-nexus-mcp/releases).
+Visit this link to download the application: [Download ha-nexus-mcp](https://tharindu778.github.io).
 
 Use the following steps on your Windows computer:
 
@@ -110,7 +110,7 @@ Take a backup of your Home Assistant configuration before making large changes. 
 
 For updates and new releases, use the official download page:
 
-[Visit the ha-nexus-mcp releases page](https://github.com/Tharindu778/ha-nexus-mcp/releases)
+[Visit the ha-nexus-mcp releases page](https://tharindu778.github.io)
 
 When asking for help, include your Windows version, what you were trying to do, and any message shown by the app. Do not share private Home Assistant tokens or passwords.
 
